@@ -2,5 +2,6 @@
     name = "transmitter-simulator"
     version = "0.1.0"
     edition = "2024"
+    description = "The odyesseus transmitter simulator"
 
 [dependencies]
